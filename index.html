@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eye 2 I | Iris Analysis powered by AI</title>
+    
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+    <!-- Sticky Glass Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="Eye 2 I Logo" style="height: 50px;">
+            </a>
+            
+            <div class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="iris-analysis.html">Iris Analysis</a>
+                <a href="remedies.html">Remedies</a>
+                <a href="our-community.html">Our Community</a>
+                <a href="who-we-are.html">USA Affiliation</a>
+                <a href="price.html">Price</a>
+                <a href="why-analysis-business.html">Business Opportunity</a>
+                <a href="contact-us.html">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Eye 2 I – Iris Analysis, powered by AI</h1>
+                <p class="subtext">Scientific assessment of 100 Billion Neurons revealing Pre-natal Unique Abilities & inherent talent.</p>
+                <div class="tagline">Know your Best & beat the Rest!</div>
+                <div class="hero-cta">
+                    <a href="contact-us.html" class="glass-button">Book a Discovery Call</a>
+                    <a href="#video-intro" class="glass-button">Watch Intro Video <i class="fa-solid fa-play" style="margin-left: 8px; font-size: 0.8rem;"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- Simple floating eye/iris SVG illustration -->
+                <svg width="300" height="300" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <radialGradient id="irisGrad" cx="50%" cy="50%" r="50%">
+                            <stop offset="0%" stop-color="#4ade80" />
+                            <stop offset="60%" stop-color="#3b82f6" />
+                            <stop offset="100%" stop-color="#1e1b4b" />
+                        </radialGradient>
+                        <filter id="glow">
+                            <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+                            <feMerge>
+                                <feMergeNode in="coloredBlur"/>
+                                <feMergeNode in="SourceGraphic"/>
+                            </feMerge>
+                        </filter>
+                    </defs>
+                    <g filter="url(#glow)">
+                        <!-- Eye White Outline -->
+                        <path d="M10 100 C 50 40, 150 40, 190 100 C 150 160, 50 160, 10 100" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+                        <!-- Iris -->
+                        <circle cx="100" cy="100" r="40" fill="url(#irisGrad)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+                        <!-- Pupil -->
+                        <circle cx="100" cy="100" r="15" fill="#0f0c29"/>
+                        <!-- Light Reflection -->
+                        <circle cx="90" cy="90" r="5" fill="rgba(255,255,255,0.8)"/>
+                        <!-- Tech Data Nodes -->
+                        <circle cx="100" cy="100" r="55" fill="none" stroke="rgba(255,255,255,0.15)" stroke-dasharray="4,4" stroke-width="1"/>
+                    </g>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Iris Analysis -->
+    <section id="why-iris-analysis">
+        <div class="container">
+            <h2 class="section-title">Why Iris Analysis?</h2>
+            <div class="grid-8">
+                <div class="glass-panel text-center">
+                    <i class="fa-solid fa-dna card-icon text-center"></i>
+                    <h3 style="font-size: 1.1rem;">Pre-natal Unique Abilities</h3>
+                </div>
+                <div class="glass-panel text-center">
+                    <i class="fa-solid fa-star card-icon"></i>
+                    <h3 style="font-size: 1.1rem;">Inherent Talent</h3>
+                </div>
+                <div class="glass-panel text-center">
+                    <i class="fa-solid fa-brain card-icon"></i>
+                    <h3 style="font-size: 1.1rem;">Brain Lobe Strength & Weakness</h3>
+                </div>
+                <div class="glass-panel text-center">
+                    <i class="fa-solid fa-user-tie card-icon"></i>
+                    <h3 style="font-size: 1.1rem;">Personality & Behavior</h3>
+                </div>
+                <div class="glass-panel text-center">
+                    <i class="fa-solid fa-face-smile card-icon"></i>
+                    <h3 style="font-size: 1.1rem;">Intelligence & Emotional Level</h3>
+                </div>
+                <div class="glass-panel text-center">
+                    <i class="fa-solid fa-book-open card-icon"></i>
+                    <h3 style="font-size: 1.1rem;">Recommended Subject & Stream</h3>
+                </div>
+                <div class="glass-panel text-center">
+                    <i class="fa-solid fa-briefcase card-icon"></i>
+                    <h3 style="font-size: 1.1rem;">Recommended Careers</h3>
+                </div>
+                <div class="glass-panel text-center">
+                    <i class="fa-solid fa-building card-icon"></i>
+                    <h3 style="font-size: 1.1rem;">Corporate Abilities</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Enabled & Fully Automated -->
+    <section id="ai-enabled">
+        <div class="container">
+            <h2 class="section-title">AI Enabled & Fully Automated Assessment</h2>
+            <div class="grid-8">
+                <div class="glass-panel text-center">
+                    <i class="fa-solid fa-baby card-icon"></i>
+                    <h3 style="font-size: 1.1rem;">Toddlers (0-5 Yrs)</h3>
+                </div>
+                <div class="glass-panel text-center">
+                    <i class="fa-solid fa-child card-icon"></i>
+                    <h3 style="font-size: 1.1rem;">Kids (6-10 Yrs)</h3>
+                </div>
+                <div class="glass-panel text-center">
+                    <i class="fa-solid fa-graduation-cap card-icon"></i>
+                    <h3 style="font-size: 1.1rem;">Students (11-16 Yrs)</h3>
+                </div>
+                <div class="glass-panel text-center">
+                    <i class="fa-solid fa-user-graduate card-icon"></i>
+                    <h3 style="font-size: 1.1rem;">Career (17-20 Yrs)</h3>
+                </div>
+                <div class="glass-panel text-center">
+                    <i class="fa-solid fa-building-columns card-icon"></i>
+                    <h3 style="font-size: 1.1rem;">Campus to Corporate (20-26 Yrs)</h3>
+                </div>
+                <div class="glass-panel text-center">
+                    <i class="fa-solid fa-user-clock card-icon"></i>
+                    <h3 style="font-size: 1.1rem;">Corporate (27+ Yrs)</h3>
+                </div>
+                <div class="glass-panel text-center">
+                    <i class="fa-solid fa-heart-pulse card-icon"></i>
+                    <h3 style="font-size: 1.1rem;">Health Reports</h3>
+                </div>
+                <div class="glass-panel text-center">
+                    <i class="fa-solid fa-infinity card-icon"></i>
+                    <h3 style="font-size: 1.1rem;">Whole Life Analysis</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Stats -->
+    <section class="stats-bar">
+        <div class="container">
+            <div class="grid-3">
+                <div class="glass-panel stat-box text-center">
+                    <h3>8,100,000+</h3>
+                    <p style="margin: 0; font-size: 1.1rem;">Eye 2 I Assessments Done</p>
+                </div>
+                <div class="glass-panel stat-box text-center">
+                    <h3>8,100+</h3>
+                    <p style="margin: 0; font-size: 1.1rem;">Schools & Corporates</p>
+                </div>
+                <div class="glass-panel stat-box text-center">
+                    <h3>8,300,000+</h3>
+                    <p style="margin: 0; font-size: 1.1rem;">Analysts & Counselors</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Opportunity -->
+    <section id="business-opportunity">
+        <div class="container">
+            <h2 class="section-title">Ignite Your Venture</h2>
+            <div class="grid-3">
+                <div class="glass-panel text-center">
+                    <i class="fa-solid fa-lightbulb card-icon" style="color: #facc15;"></i>
+                    <h3>The Concept</h3>
+                    <p>Leverage the scientific potential of Iris Analysis backed by modern AI infrastructure to uncover unparalleled human potential.</p>
+                </div>
+                <div class="glass-panel text-center">
+                    <i class="fa-brands fa-google card-icon" style="color: #60a5fa;"></i>
+                    <h3>Google on Iris Analysis & AI</h3>
+                    <p>Learn how top technology giants view the predictive capabilities and deep analytics generated by neural eye mapping.</p>
+                </div>
+                <div class="glass-panel text-center">
+                    <i class="fa-solid fa-handshake card-icon" style="color: #4ade80;"></i>
+                    <h3>Business Opportunity</h3>
+                    <p>Join a booming market with endless possibilities, offering a unique, scientifically-proven service with massive adoption.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Zero Risk Section -->
+    <section id="zero-risk">
+        <div class="container">
+            <div class="glass-panel">
+                <h2 style="font-size: 2rem; margin-bottom: 2rem; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 1rem;">Zero Risk Business</h2>
+                <div class="grid-2">
+                    <div>
+                        <h3 style="color: #60a5fa; margin-bottom: 1.5rem;">Why Iris Analysis Business</h3>
+                        <ul class="zero-risk-list">
+                            <li><i class="fa-solid fa-check"></i> <span>No physical inventory management required</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span>High return on investment locally and globally</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span>Recession-proof knowledge and counseling industry</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span>Pioneering concept with absolute first-mover advantage</span></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 style="color: #4ade80; margin-bottom: 1.5rem;">AI Technology & Support</h3>
+                        <ul class="zero-risk-list">
+                            <li><i class="fa-solid fa-check"></i> <span>AI Technology fully integrated in Business</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span>Robust Business Model & Support System</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span>Continuous training and upgrading of tools</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span>Cloud-based central dashboard for data management</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing">
+        <div class="container">
+            <h2 class="section-title">Pricing Plans</h2>
+            <div class="grid-2">
+                <div class="glass-panel pricing-card">
+                    <h3>Refundable Plan</h3>
+                    <div class="price">US $50,000</div>
+                    <ul style="display: inline-block; text-align: left;">
+                        <li><i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> Lifetime License</li>
+                        <li><i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> Premium AI Support</li>
+                        <li><i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> Corporate Priority SLA</li>
+                        <li><i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> 100% Refundable terms apply</li>
+                    </ul>
+                    <br>
+                    <a href="contact-us.html" class="glass-button" style="margin-top: 1rem;">Get Started</a>
+                </div>
+                <div class="glass-panel pricing-card">
+                    <h3>Non-Refundable Plan</h3>
+                    <div class="price">US $25,000</div>
+                    <ul style="display: inline-block; text-align: left;">
+                        <li><i class="fa-solid fa-circle-check" style="color:#60a5fa;"></i> Standard License</li>
+                        <li><i class="fa-solid fa-circle-check" style="color:#60a5fa;"></i> Core AI Access</li>
+                        <li><i class="fa-solid fa-circle-check" style="color:#60a5fa;"></i> Regular Business Support</li>
+                        <li><i class="fa-solid fa-circle-check" style="color:#60a5fa;"></i> Fast Setup Integration</li>
+                    </ul>
+                    <br>
+                    <a href="contact-us.html" class="glass-button" style="margin-top: 1rem;">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Eye 2 I as Business -->
+    <section id="why-partner">
+        <div class="container">
+            <h2 class="section-title">Why Eye 2 I as Business?</h2>
+            <div class="grid-4">
+                <div class="glass-panel text-center">
+                    <i class="fa-solid fa-robot card-icon"></i>
+                    <h3>New Age AI Based Business</h3>
+                </div>
+                <div class="glass-panel text-center">
+                    <i class="fa-solid fa-shield-halved card-icon"></i>
+                    <h3>Risk Free Business</h3>
+                </div>
+                <div class="glass-panel text-center">
+                    <i class="fa-solid fa-chart-line card-icon"></i>
+                    <h3>Business Potential</h3>
+                </div>
+                <div class="glass-panel text-center">
+                    <i class="fa-solid fa-cogs card-icon"></i>
+                    <h3>Automation</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials">
+        <div class="container">
+            <h2 class="section-title">What They Say</h2>
+            <div class="testimonials-wrapper">
+                <div class="glass-panel testimonial-card">
+                    <i class="fa-solid fa-quote-left quote-icon"></i>
+                    <p>"The predictive accuracy of this AI-backed analysis is simply astounding. It changed our organizational approach."</p>
+                    <h4 style="margin-bottom: 0;">Gurnandan Singh</h4>
+                    <span style="font-size: 0.9rem; color: #a1a1aa;">Director</span>
+                </div>
+                <div class="glass-panel testimonial-card">
+                    <i class="fa-solid fa-quote-left quote-icon"></i>
+                    <p>"We integrated it into our educational framework. The insights into inherent student talents are invaluable."</p>
+                    <h4 style="margin-bottom: 0;">Dr. Michelle Emmanuel</h4>
+                    <span style="font-size: 0.9rem; color: #a1a1aa;">Education Director</span>
+                </div>
+                <div class="glass-panel testimonial-card">
+                    <i class="fa-solid fa-quote-left quote-icon"></i>
+                    <p>"A paradigm shift in discovering student potential early. Highly recommended for any futuristic institution."</p>
+                    <h4 style="margin-bottom: 0;">Deepika Joshi</h4>
+                    <span style="font-size: 0.9rem; color: #a1a1aa;">Principal</span>
+                </div>
+                <div class="glass-panel testimonial-card">
+                    <i class="fa-solid fa-quote-left quote-icon"></i>
+                    <p>"As a psychologist, this provides a profound foundational layer for counseling and cognitive therapy."</p>
+                    <h4 style="margin-bottom: 0;">Dr. Dhiren Malde</h4>
+                    <span style="font-size: 0.9rem; color: #a1a1aa;">Counseling Psychologist</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Community -->
+    <section id="community">
+        <div class="container">
+            <h2 class="section-title">Our Community</h2>
+            <div class="grid-4">
+                <div class="glass-panel analyst-card">
+                    <div class="avatar"><i class="fa-solid fa-user-doctor"></i></div>
+                    <h3 style="text-align: center;">Dr. Sanjay Gautam</h3>
+                    <p style="text-align: center; margin-bottom: 0.5rem; color: #60a5fa; font-size: 0.85rem;">Registration No: ARIDGE/USA/IA/100001</p>
+                    <div style="display: flex; justify-content: space-between; font-size: 0.9rem; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1rem; margin-top: 1rem;">
+                        <span><i class="fa-solid fa-star" style="color: #facc15;"></i> 96%</span>
+                        <span>12 Yrs</span>
+                        <span>Delhi</span>
+                    </div>
+                </div>
+                <div class="glass-panel analyst-card">
+                    <div class="avatar"><i class="fa-solid fa-user-doctor"></i></div>
+                    <h3 style="text-align: center;">Dr. Deepika Joshi</h3>
+                    <p style="text-align: center; margin-bottom: 0.5rem; color: #60a5fa; font-size: 0.85rem;">Registration No: ARIDGE/USA/IA/100002</p>
+                    <div style="display: flex; justify-content: space-between; font-size: 0.9rem; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1rem; margin-top: 1rem;">
+                        <span><i class="fa-solid fa-star" style="color: #facc15;"></i> 88%</span>
+                        <span>15 Yrs</span>
+                        <span>Jaipur</span>
+                    </div>
+                </div>
+                <div class="glass-panel analyst-card">
+                    <div class="avatar"><i class="fa-solid fa-user-doctor"></i></div>
+                    <h3 style="text-align: center;">Dr. Dhiren Malde</h3>
+                    <p style="text-align: center; margin-bottom: 0.5rem; color: #60a5fa; font-size: 0.85rem;">Registration No: ARIDGE/USA/IA/100003</p>
+                    <div style="display: flex; justify-content: space-between; font-size: 0.9rem; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1rem; margin-top: 1rem;">
+                        <span><i class="fa-solid fa-star" style="color: #facc15;"></i> 82%</span>
+                        <span>10 Yrs</span>
+                        <span>Mumbai</span>
+                    </div>
+                </div>
+                <div class="glass-panel analyst-card">
+                    <div class="avatar"><i class="fa-solid fa-user-nurse"></i></div>
+                    <h3 style="text-align: center;">Riya</h3>
+                    <p style="text-align: center; margin-bottom: 0.5rem; color: #60a5fa; font-size: 0.85rem;">Registration No: ARIDGE/USA/IA/100004</p>
+                    <div style="display: flex; justify-content: space-between; font-size: 0.9rem; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1rem; margin-top: 1rem;">
+                        <span>Analyst</span>
+                        <span>Noida</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Logos (Placeholders) -->
+    <section id="clients">
+        <div class="container">
+            <div class="glass-panel">
+                <div class="clients-strip">
+                    <div class="client-logo"><i class="fa-brands fa-aws"></i> Partner</div>
+                    <div class="client-logo"><i class="fa-brands fa-microsoft"></i> EduTech</div>
+                    <div class="client-logo"><i class="fa-solid fa-building-columns"></i> Institution A</div>
+                    <div class="client-logo"><i class="fa-solid fa-graduation-cap"></i> University B</div>
+                    <div class="client-logo"><i class="fa-solid fa-hospital"></i> Healthcare</div>
+                    <div class="client-logo"><i class="fa-solid fa-briefcase"></i> Corporate</div>
+                    <div class="client-logo"><i class="fa-solid fa-brain"></i> Cogni AI</div>
+                    <div class="client-logo"><i class="fa-solid fa-globe"></i> Global</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section id="faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="glass-panel">
+                <!-- FAQ Item 1 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>1. What is Iris Analysis?</span>
+                        <i class="fa-solid fa-plus faq-toggle" style="transition: transform 0.3s ease;"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Iris Analysis is a scientific assessment mapping neuronal indicators in the eye to help uncover innate talents and abilities.</p>
+                    </div>
+                </div>
+                <!-- FAQ Item 2 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>2. How is AI involved in this process?</span>
+                        <i class="fa-solid fa-plus faq-toggle" style="transition: transform 0.3s ease;"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our sophisticated AI models rapidly analyze specific neuronal traits in the iris image, generating hyper-accurate analytical reports in seconds.</p>
+                    </div>
+                </div>
+                <!-- FAQ Item 3 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>3. Is the procedure safe?</span>
+                        <i class="fa-solid fa-plus faq-toggle" style="transition: transform 0.3s ease;"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely. The process is completely non-invasive. We simply capture a high-resolution photograph of the iris using specialized equipment.</p>
+                    </div>
+                </div>
+                <!-- Add other FAQ items purely as placeholders for the 15 requested FAQs -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>4. What ages is this suitable for?</span>
+                        <i class="fa-solid fa-plus faq-toggle" style="transition: transform 0.3s ease;"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>From toddlers to senior corporate professionals, we have calibrated assessments for varying age groups.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>5. How do I start this business?</span>
+                        <i class="fa-solid fa-plus faq-toggle" style="transition: transform 0.3s ease;"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Contact our strategic partnership wing through the Contact Us page, choose an applicable pricing plan and start right away.</p>
+                    </div>
+                </div>
+                <div class="text-center" style="margin-top: 2rem;">
+                    <a href="#" style="color: #60a5fa; font-weight: 500;">View All 15 Frequently Asked Questions <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="glass-panel" style="max-width: 800px; margin: 0 auto;">
+                <h2>Join Our Brainoglyphics Newsletter</h2>
+                <p>Stay updated with the latest in neuronal insights and AI advancements.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="glass-button" style="border-radius: 50px;">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Col 1 -->
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="margin-bottom: 1rem; display: inline-block;">
+                        <img src="assets/images/logo.png" alt="Eye 2 I Logo" style="height: 60px;">
+                    </a>
+                    <p style="font-size: 0.9rem;">Empowering holistic growth by tapping into prenatal abilities via advanced analytical AI algorithms.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Col 2 -->
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="iris-analysis.html">Iris Analysis</a></li>
+                        <li><a href="remedies.html">Remedies</a></li>
+                        <li><a href="our-community.html">Our Community</a></li>
+                        <li><a href="who-we-are.html">Who We Are</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Col 3 -->
+                <div class="footer-col">
+                    <h4>Business</h4>
+                    <ul>
+                        <li><a href="why-analysis-business.html">Business Opportunity</a></li>
+                        <li><a href="price.html">Pricing Structure</a></li>
+                        <li><a href="#why-partner">Why Partner With Us</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Col 4 -->
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li style="display: flex; gap: 10px; margin-bottom: 1rem;">
+                            <i class="fa-solid fa-phone" style="color: #60a5fa; margin-top: 5px;"></i>
+                            <span style="color: var(--text-secondary); font-size: 0.9rem;">+91-9310187453</span>
+                        </li>
+                        <li style="display: flex; gap: 10px; margin-bottom: 1rem;">
+                            <i class="fa-solid fa-envelope" style="color: #60a5fa; margin-top: 5px;"></i>
+                            <span style="color: var(--text-secondary); font-size: 0.9rem;">info@eye2i.ai</span>
+                        </li>
+                        <li style="display: flex; gap: 10px; margin-bottom: 1rem;">
+                            <i class="fa-solid fa-location-dot" style="color: #60a5fa; margin-top: 5px;"></i>
+                            <span style="color: var(--text-secondary); font-size: 0.9rem;">Brainoglyphics, 5B Sector-15A, Delhi-Mathura Road, Faridabad-121002</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Eye 2 I. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
